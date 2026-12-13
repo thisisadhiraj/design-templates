@@ -87,4 +87,4 @@ jobs:
 
       - name: Purge jsDelivr cache
         run: |
-          curl -s "https://jsdelivr.net"
+          curl -s "https://purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/index.json"
