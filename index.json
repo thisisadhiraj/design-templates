@@ -16,5 +16,15 @@
     "version": 1,
     "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/happy-diwali.webp",
     "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/happy-diwali.json"
+  },
+    {
+    "id": "dashboard-design-01",
+    "title": "Dashboard Design",
+    "category": "Dashboard",
+    "tags": "dashboard, ui, analytics, modern, chart, interface, web, layout",
+    "version": 1,
+    "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/dashboard-design.jpeg",
+    "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/dashboard-design.json"
   }
+
 ]
