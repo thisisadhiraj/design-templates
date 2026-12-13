@@ -1,21 +1,42 @@
 [
   {
-    "id": "wedding-mehendi-01",
-    "title": "Wedding Mehendi Invitation",
-    "category": "Invitation",
-    "tags": "wedding, mehendi, invitation, marriage, ceremony, traditional, green, gold",
+    "id": "Festival--merry-christmas",
+    "title": "Merry Christmas",
+    "category": "Festival",
+    "tags": "festival, merry, christmas",
+    "format": "svg",
     "version": 1,
-    "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/wedding-mehendi.webp",
-    "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/wedding-mehendi.json"
+    "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/Festival--merry-christmas.jpg",
+    "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/Festival--merry-christmas.svg"
   },
-    {
-    "id": "dashboard-design-01",
+  {
+    "id": "dashboard-design",
     "title": "Dashboard Design",
-    "category": "Dashboard",
-    "tags": "dashboard, ui, analytics, modern, chart, interface, web, layout",
+    "category": "",
+    "tags": "dashboard, design",
+    "format": "json",
     "version": 1,
     "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/dashboard-design.jpeg",
     "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/dashboard-design.json"
+  },
+  {
+    "id": "happy-diwali",
+    "title": "Happy Diwali",
+    "category": "",
+    "tags": "happy, diwali",
+    "format": "json",
+    "version": 1,
+    "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/happy-diwali.webp",
+    "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/happy-diwali.json"
+  },
+  {
+    "id": "wedding-mehendi",
+    "title": "Wedding Mehendi",
+    "category": "",
+    "tags": "wedding, mehendi",
+    "format": "json",
+    "version": 1,
+    "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/wedding-mehendi.webp",
+    "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/wedding-mehendi.json"
   }
-
 ]
