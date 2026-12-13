@@ -1,0 +1,182 @@
+[{
+  "version": "1.0",
+  "image": {
+    "name": "/var/www/imageconvert_usr/data/www/imageconvert.org/image_new/imageconvert.org-new/public/uploadt/Purple Festive Happy Diwali Greeting Instagram Post (1).png",
+    "permissions": 644,
+    "format": "JSON",
+    "formatDescription": "The image format and characteristics",
+    "mimeType": "application/json",
+    "class": "PseudoClass",
+    "geometry": {
+      "width": 1080,
+      "height": 1080,
+      "x": 0,
+      "y": 0
+    },
+    "units": "Undefined",
+    "type": "Palette",
+    "endianness": "Undefined",
+    "colorspace": "sRGB",
+    "depth": 8,
+    "baseDepth": 8,
+    "channelDepth": {
+      "red": 8,
+      "green": 8,
+      "blue": 8
+    },
+    "pixels": 1166400,
+    "imageStatistics": {
+      "all": {
+        "min": 6,
+        "max": 255,
+        "mean": 115.793,
+        "standardDeviation": 53.7639,
+        "kurtosis": -1.14797,
+        "skewness": 0.113108,
+        "entropy": 0.850441
+      }
+    },
+    "channelStatistics": {
+      "red": {
+        "min": 16,
+        "max": 255,
+        "mean": 183.763,
+        "standardDeviation": 52.8965,
+        "kurtosis": 0.533446,
+        "skewness": -0.788261,
+        "entropy": 0.877094
+      },
+      "green": {
+        "min": 6,
+        "max": 255,
+        "mean": 53.1727,
+        "standardDeviation": 61.3396,
+        "kurtosis": 2.6932,
+        "skewness": 1.95862,
+        "entropy": 0.81414
+      },
+      "blue": {
+        "min": 6,
+        "max": 254,
+        "mean": 110.443,
+        "standardDeviation": 47.0556,
+        "kurtosis": 0.55905,
+        "skewness": -0.793642,
+        "entropy": 0.86009
+      }
+    },
+    "colormapEntries": 256,
+    "colormap": [
+        "#FF25A0","#981173","#951072","#FCE895","#E11E8A",
+      "#830D6D","#8F0F70","#D91D87","#921071","#8A0E6F",
+      "#CD1A83","#E51F8B","#9D1175","#870E6E","#DC1D88",
+      "#D01B84","#D51C86","#800C6C","#D21B85","#B9177D",
+      "#A91478","#BD177F","#CA1A83","#C41881","#AD147A",
+      "#A11276","#A51377","#C81982","#B1157B","#B5167C",
+      "#C11880","#DE1D89","#7E0C6B","#FEF6BF","#C00670",
+      "#FF25DC","#D71C86","#DC2889","#D32786","#1B1B0C",
+      "#211D10","#180C09","#901971","#FA23A3","#100B0A",
+      "#2D190E","#FF32A0","#8B1570","#F96D12","#FEFFFE",
+      "#1A140F","#971A74","#230F09","#CF5A0E","#391C10",
+      "#E52A8C","#451A08","#62622B","#FD9333","#932073",
+      "#F222A0","#FB810C","#C34912","#D3740E","#B95A0D",
+      "#FB7D2A","#3A1206","#B1420D","#9E3A10","#E37C0F",
+      "#FC940C","#541B08","#DE348A","#E9209A","#D63488",
+      "#E4630D","#A75311","#752208","#87146D","#D27538",
+      "#833511","#972774","#E48D43","#FADC88","#5E5810",
+      "#2E0F07","#C17111","#922B0C","#FAE8BE","#641D07",
+      "#4C4A11","#9D2476","#E09B57","#FAB25B","#746114",
+      "#FEA60F","#E88C0F","#CE602F","#E8388D","#E4AC66",
+      "#FDF3A3","#2A2608","#87670F","#E37B37","#F5B7A6",
+      "#555526","#AB6F0E","#726A37","#DD458A","#F89C4F",
+      "#F7DAB5","#FBCE76","#794F0B","#DE1D97","#904F0B",
+      "#723614","#ECBF72","#60470B","#BC2B0B","#9A650D",
+      "#3D310C","#914A24","#D31992","#FCC168","#DE7D58",
+      "#E78E6E","#FDF5D2","#A6250B","#602C13","#F1BE8A",
+      "#FDA73C","#F95410","#2E2C2B","#F5CC84","#AF870E",
+      "#D0360D","#A13378","#48090B","#A63F78","#FEB913",
+      "#DFB09F","#881011","#A0642F","#E36028","#987E16",
+      "#E4440F","#990921","#F9C8AC","#C28F10","#9A3074",
+      "#ECCFB1","#E0AC81","#4B2315","#E84E8C","#CC9049",
+      "#FEF7B3","#4F3508","#D38D22","#B7662D","#E6C0A6",
+      "#8A1D70","#5F0811","#88682A","#F88250","#BD5E61",
+      "#B10B1F","#AC4A35","#C87450","#B47D3A","#CE9B85",
+      "#7A4627","#272321","#750716","#C6198E","#D0886C",
+      "#F8AA7E","#897940","#E9A311","#FE499F","#B84B4C",
+      "#F7A596","#F7D197","#FCC03E","#DB0A40","#902672",
+      "#B81689","#513F23","#84563D","#CCAA11","#FC9A6C",
+      "#F621CC","#7A6C60","#F76340","#CE1026","#F40E45",
+      "#A76F50","#BE0B34","#AD4C7B","#ECF6F8","#FEFAE6",
+      "#FADFA4","#DF99A4","#D67E9A","#9D5255","#D45E6A",
+      "#C0A768","#DEA946","#FDD310","#62584A","#ED9685",
+      "#F73B42","#B28859","#EB1DBA","#E0C70F","#EFEAE3",
+      "#E6172E","#C0B0A8","#DA5D90","#FADA45","#AC9475",
+      "#ADA620","#F11B62","#E3DAD1","#CE3175","#D64640",
+      "#8B815E","#AEB185","#A6153F","#DF18A8","#C6718C",
+      "#CCC4C5","#FF36D5","#C5538C","#F8EF76","#3B3C43",
+      "#D3C595","#F9D3CD","#762331","#C21D54","#BC4287",
+      "#CBC671","#B29993","#B62D82","#C8C437","#922B49",
+      "#D4D9EF","#F06F87","#D9E8B5","#DBE190","#85877E",
+      "#464C6A","#9F738A","#57638B","#FB64B9","#BD96E2",
+      "#9C53EC"
+    ],
+    "renderingIntent": "Perceptual",
+    "gamma": 0.454545,
+    "chromaticity": {
+      "redPrimary": {
+        "x": 0.64,
+        "y": 0.33
+      },
+      "greenPrimary": {
+        "x": 0.3,
+        "y": 0.6
+      },
+      "bluePrimary": {
+        "x": 0.15,
+        "y": 0.06
+      },
+      "whitePrimary": {
+        "x": 0.3127,
+        "y": 0.329
+      }
+    },
+    "backgroundColor": "#FFFFFF",
+    "borderColor": "#DFDFDF",
+    "matteColor": "#BDBDBD",
+    "transparentColor": "#000000",
+    "interlace": "None",
+    "intensity": "Undefined",
+    "compose": "Over",
+    "pageGeometry": {
+      "width": 1080,
+      "height": 1080,
+      "x": 0,
+      "y": 0
+    },
+    "dispose": "Undefined",
+    "iterations": 0,
+    "compression": "Zip",
+    "orientation": "Undefined",
+    "properties": {
+      "date:create": "2026-12-13T04:42:37+00:00",
+      "date:modify": "2026-12-13T04:42:37+00:00",
+      "date:timestamp": "2026-12-13T04:42:39+00:00",
+      "png:IHDR.bit-depth-orig": "8",
+      "png:IHDR.bit_depth": "8",
+      "png:IHDR.color-type-orig": "3",
+      "png:IHDR.color_type": "3 (Indexed)",
+      "png:IHDR.interlace_method": "0 (Not interlaced)",
+      "png:IHDR.width,height": "1080, 1080",
+      "png:PLTE.number_colors": "256",
+      "signature": "f5bae131c6563f67dbb555b54fdc4bf6285293eba6b0b2f253782d68ba255156"
+    },
+    "tainted": false,
+    "filesize": "223233B",
+    "numberPixels": "1.1664M",
+    "pixelsPerSecond": "45.8097MB",
+    "userTime": "0.020u",
+    "elapsedTime": "0:01.025",
+    "version": "ImageMagick 6.9.12-98 Q16 x86_64 18038 https://legacy.imagemagick.org"
+  }
+}
+]
