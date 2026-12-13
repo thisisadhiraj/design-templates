@@ -84,3 +84,7 @@ jobs:
           git add index.json
           git diff --staged --quiet || git commit -m "Auto-update index.json"
           git push
+
+      - name: Purge jsDelivr cache
+        run: |
+          curl -s "https://jsdelivr.net"
