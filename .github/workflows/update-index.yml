@@ -1,0 +1,86 @@
+name: Auto-Update index.json
+
+on:
+  push:
+    branches: [ main ]
+    paths:
+      - 'templates/**'
+      - 'thumbs/**'
+
+permissions:
+  contents: write
+
+jobs:
+  build-index:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate index.json
+        run: |
+          node -e '
+          const fs = require("fs");
+          const path = require("path");
+
+          const user = "thisisadhiraj";
+          const repo = "design-templates";
+          const base = "https://" + `cdn.jsdelivr.net/gh/${user}/${repo}@main`;
+
+          const formatWords = (str) =>
+            str.split("-").filter(Boolean).map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
+
+          let existing = [];
+          if (fs.existsSync("index.json")) {
+            try { existing = JSON.parse(fs.readFileSync("index.json", "utf8")); } catch (e) {}
+          }
+          const existingMap = new Map(existing.map(item => [item.id, item]));
+
+          const templates = fs.readdirSync("templates").filter(f => f.endsWith(".json"));
+          const thumbs = fs.readdirSync("thumbs");
+
+          const result = templates.map(file => {
+            const slug = path.basename(file, ".json");
+            const thumbFile = thumbs.find(t => path.basename(t, path.extname(t)) === slug) || `${slug}.jpg`;
+            const prev = existingMap.get(slug) || {};
+
+            let parsedCategories = [];
+            let namePart = slug;
+
+            if (slug.includes("--")) {
+              const parts = slug.split("--");
+              parsedCategories = parts[0]
+                .split("+")
+                .filter(Boolean)
+                .map(c => formatWords(c));
+              namePart = parts.slice(1).join("-");
+            }
+
+            const categoryString = parsedCategories.join(", ");
+            const autoTitle = formatWords(namePart);
+            const autoTags = [
+              ...parsedCategories.map(c => c.toLowerCase()),
+              ...namePart.split("-")
+            ].filter(Boolean).join(", ");
+
+            return {
+              id: slug,
+              title: prev.title || autoTitle,
+              category: categoryString || prev.category || "",
+              tags: prev.tags || autoTags,
+              version: prev.version || 1,
+              thumbnail: `${base}/thumbs/${thumbFile}`,
+              dataUrl: `${base}/templates/${file}`
+            };
+          });
+
+          fs.writeFileSync("index.json", JSON.stringify(result, null, 2) + "\n");
+          '
+
+      - name: Commit updated index.json
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@https://github.com"
+          git add index.json
+          git diff --staged --quiet || git commit -m "Auto-update index.json"
+          git push
