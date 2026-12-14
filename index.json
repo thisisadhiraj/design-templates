@@ -70,6 +70,16 @@
     "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/marketing--marketing-success-design.json"
   },
   {
+    "id": "offer--best-sale-shop-now",
+    "title": "Best Sale Shop Now",
+    "category": "Offer",
+    "tags": "offer, best, sale, shop, now",
+    "format": "json",
+    "version": 1,
+    "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/offer--best-sale-shop-now.jpg",
+    "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/offer--best-sale-shop-now.json"
+  },
+  {
     "id": "wedding-mehendi",
     "title": "Wedding Mehendi",
     "category": "",
