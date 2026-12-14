@@ -30,6 +30,16 @@
     "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/happy-diwali.json"
   },
   {
+    "id": "marketing--marketing-success-design",
+    "title": "Marketing Success Design",
+    "category": "Marketing",
+    "tags": "marketing, marketing, success, design",
+    "format": "json",
+    "version": 1,
+    "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/marketing--marketing-success-design.jpg",
+    "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/marketing--marketing-success-design.json"
+  },
+  {
     "id": "wedding-mehendi",
     "title": "Wedding Mehendi",
     "category": "",
