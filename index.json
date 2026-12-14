@@ -40,6 +40,16 @@
     "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/happy-diwali.json"
   },
   {
+    "id": "invitation--classic-wedding-bihe-invitation-card",
+    "title": "Classic Wedding Bihe Invitation Card",
+    "category": "Invitation",
+    "tags": "invitation, classic, wedding, bihe, invitation, card",
+    "format": "json",
+    "version": 1,
+    "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/invitation--classic-wedding-bihe-invitation-card.jpg",
+    "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/invitation--classic-wedding-bihe-invitation-card.json"
+  },
+  {
     "id": "marketing--brand-vs.-competitor-go-from-plugin",
     "title": "Brand Vs. Competitor Go From Plugin",
     "category": "Marketing",
