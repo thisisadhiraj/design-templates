@@ -1,0 +1,120 @@
+{
+  "metadata": {
+    "uuid": "30B302AEEDA1453AA0570D0D6B4B60AF",
+    "name": "Presetpro - Film Emulation",
+    "shortName": "",
+    "sortName": "",
+    "group": "Presetpro - Film Emulation",
+    "description": "",
+    "presetType": "Normal",
+    "cluster": "",
+    "version": "12.4",
+    "processVersion": "11.0",
+    "cameraModelRestriction": "",
+    "copyright": "",
+    "contactInfo": "",
+    "supportsAmount": false,
+    "supportsColor": true,
+    "supportsMonochrome": true,
+    "supportsHighDynamicRange": true,
+    "supportsNormalDynamicRange": true,
+    "supportsSceneReferred": true,
+    "supportsOutputReferred": true,
+    "hasSettings": true
+  },
+  "basic": {
+    "whiteBalance": "As Shot",
+    "contrast": 5,
+    "highlights": -28,
+    "shadows": 15,
+    "whites": -12,
+    "blacks": 0,
+    "texture": 0,
+    "clarity": 0,
+    "dehaze": 0,
+    "vibrance": 0,
+    "saturation": 0
+  },
+  "toneCurve": {
+    "name": "Custom",
+    "parametric": {
+      "shadows": 0,
+      "darks": 0,
+      "lights": 15,
+      "highlights": -17,
+      "shadowSplit": 15,
+      "midtoneSplit": 38,
+      "highlightSplit": 68
+    },
+    "rgb": [[0, 0], [48, 42], [128, 129], [192, 195], [255, 255]],
+    "red": [[0, 0], [38, 24], [77, 66], [121, 117], [196, 201], [255, 255]],
+    "green": [[0, 0], [36, 27], [123, 117], [193, 200], [255, 255]],
+    "blue": [[0, 0], [37, 27], [124, 116], [193, 201], [255, 255]]
+  },
+  "hsl": {
+    "hue": {
+      "red": 8,
+      "orange": 0,
+      "yellow": 0,
+      "green": 17,
+      "aqua": 0,
+      "blue": -17,
+      "purple": 0,
+      "magenta": 5
+    },
+    "saturation": {
+      "red": 0,
+      "orange": 0,
+      "yellow": 0,
+      "green": -17,
+      "aqua": -17,
+      "blue": -11,
+      "purple": -24,
+      "magenta": -5
+    },
+    "luminance": {
+      "red": -12,
+      "orange": 0,
+      "yellow": 12,
+      "green": 10,
+      "aqua": -6,
+      "blue": -18,
+      "purple": -7,
+      "magenta": 0
+    }
+  },
+  "splitToning": {
+    "shadowHue": 0,
+    "shadowSaturation": 0,
+    "highlightHue": 0,
+    "highlightSaturation": 0,
+    "balance": 0
+  },
+  "detail": {
+    "sharpness": 25,
+    "sharpenRadius": 1.0,
+    "sharpenDetail": 25,
+    "sharpenEdgeMasking": 0,
+    "luminanceSmoothing": 0,
+    "colorNoiseReduction": 25,
+    "colorNoiseReductionDetail": 50,
+    "colorNoiseReductionSmoothness": 50
+  },
+  "effects": {
+    "postCropVignetteAmount": 0,
+    "overrideLookVignette": false,
+    "grainAmount": 12,
+    "grainSize": 25,
+    "grainFrequency": 52,
+    "grainSeed": 898091413
+  },
+  "calibration": {
+    "shadowTint": 0,
+    "redHue": 10,
+    "redSaturation": 13,
+    "greenHue": 14,
+    "greenSaturation": -28,
+    "blueHue": 13,
+    "blueSaturation": -28
+  }
+}
