@@ -1,5 +1,11 @@
 [
   {
+    "id": "Vintage--dramatic-film-emulation-preset",
+    "title": "Dramatic Film Emulation Preset",
+    "category": "Vintage",
+    "presetUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/presets/Vintage--dramatic-film-emulation-preset.json"
+  },
+  {
     "id": "cinematic--polaroid-cinematic",
     "title": "Polaroid Cinematic",
     "category": "Cinematic",
