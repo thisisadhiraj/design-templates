@@ -1,4 +1,4 @@
-name: Auto-Update index.json
+name: Auto-Update index.json & presets.json
 
 on:
   push:
@@ -6,6 +6,7 @@ on:
     paths:
       - 'templates/**'
       - 'thumbs/**'
+      - 'presets/**'
 
 permissions:
   contents: write
@@ -17,7 +18,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate index.json
+      - name: Generate index.json and presets.json
         run: |
           node -e '
           const fs = require("fs");
@@ -30,6 +31,7 @@ jobs:
           const formatWords = (str) =>
             str.split("-").filter(Boolean).map(w => w.charAt(0).toUpperCase() + w.slice(1)).join(" ");
 
+          // 1. Build index.json (Templates)
           let existing = [];
           if (fs.existsSync("index.json")) {
             try { existing = JSON.parse(fs.readFileSync("index.json", "utf8")); } catch (e) {}
@@ -37,8 +39,10 @@ jobs:
           const existingMap = new Map(existing.map(item => [item.id, item]));
 
           const allowedExts = [".json", ".svg"];
-          const templates = fs.readdirSync("templates").filter(f => allowedExts.includes(path.extname(f).toLowerCase()));
-          const thumbs = fs.readdirSync("thumbs");
+          const templates = fs.existsSync("templates")
+            ? fs.readdirSync("templates").filter(f => allowedExts.includes(path.extname(f).toLowerCase()))
+            : [];
+          const thumbs = fs.existsSync("thumbs") ? fs.readdirSync("thumbs") : [];
 
           const result = templates.map(file => {
             const ext = path.extname(file);
@@ -51,19 +55,13 @@ jobs:
 
             if (slug.includes("--")) {
               const parts = slug.split("--");
-              parsedCategories = parts[0]
-                .split("+")
-                .filter(Boolean)
-                .map(c => formatWords(c));
+              parsedCategories = parts[0].split("+").filter(Boolean).map(c => formatWords(c));
               namePart = parts.slice(1).join("-");
             }
 
             const categoryString = parsedCategories.join(", ");
             const autoTitle = formatWords(namePart);
-            const autoTags = [
-              ...parsedCategories.map(c => c.toLowerCase()),
-              ...namePart.split("-")
-            ].filter(Boolean).join(", ");
+            const autoTags = [...parsedCategories.map(c => c.toLowerCase()), ...namePart.split("-")].filter(Boolean).join(", ");
 
             return {
               id: slug,
@@ -78,17 +76,41 @@ jobs:
           });
 
           fs.writeFileSync("index.json", JSON.stringify(result, null, 2) + "\n");
+
+          // 2. Build presets.json (.json photo slider presets)
+          const presetFiles = fs.existsSync("presets")
+            ? fs.readdirSync("presets").filter(f => f.toLowerCase().endsWith(".json"))
+            : [];
+
+          const presetsResult = presetFiles.map(file => {
+            const slug = path.basename(file, ".json");
+            let category = "General";
+            let namePart = slug;
+            if (slug.includes("--")) {
+              const parts = slug.split("--");
+              category = formatWords(parts[0]);
+              namePart = parts.slice(1).join("-");
+            }
+            return {
+              id: slug,
+              title: formatWords(namePart),
+              category: category,
+              presetUrl: `${base}/presets/${file}`
+            };
+          });
+
+          fs.writeFileSync("presets.json", JSON.stringify(presetsResult, null, 2) + "\n");
           '
 
-      - name: Commit updated index.json
+      - name: Commit updated JSON files
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@https://github.com"
-          git add index.json
-          git diff --staged --quiet || git commit -m "Auto-update index.json"
+          git add index.json presets.json
+          git diff --staged --quiet || git commit -m "Auto-update index and presets"
           git push
 
       - name: Purge jsDelivr cache
         run: |
           curl -s "https://purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/index.json"
-
+          curl -s "https://purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/presets.json"
