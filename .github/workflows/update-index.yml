@@ -1,4 +1,4 @@
-name: Auto-Update index.json & presets.json
+name: Auto-Update index.json, presets.json & fonts.json
 
 on:
   push:
@@ -7,6 +7,7 @@ on:
       - 'templates/**'
       - 'thumbs/**'
       - 'presets/**'
+      - 'fonts/**'
 
 permissions:
   contents: write
@@ -18,7 +19,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - name: Generate index.json and presets.json
+      - name: Generate index.json, presets.json, and fonts.json
         run: |
           node -e '
           const fs = require("fs");
@@ -100,17 +101,45 @@ jobs:
           });
 
           fs.writeFileSync("presets.json", JSON.stringify(presetsResult, null, 2) + "\n");
+
+          // 3. Build fonts.json (.ttf, .otf, .woff, .woff2)
+          const fontExts = [".ttf", ".otf", ".woff", ".woff2"];
+          const fontFiles = fs.existsSync("fonts")
+            ? fs.readdirSync("fonts").filter(f => fontExts.includes(path.extname(f).toLowerCase()))
+            : [];
+
+          const fontsResult = fontFiles.map(file => {
+            const ext = path.extname(file);
+            const slug = path.basename(file, ext);
+            let category = "General";
+            let namePart = slug;
+            if (slug.includes("--")) {
+              const parts = slug.split("--");
+              category = formatWords(parts[0]);
+              namePart = parts.slice(1).join("-");
+            }
+            return {
+              id: slug,
+              family: formatWords(namePart),
+              category: category,
+              format: ext.replace(".", "").toLowerCase(),
+              fontUrl: `${base}/fonts/${file}`
+            };
+          });
+
+          fs.writeFileSync("fonts.json", JSON.stringify(fontsResult, null, 2) + "\n");
           '
 
       - name: Commit updated JSON files
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
-          git add index.json presets.json
-          git diff --staged --quiet || git commit -m "Auto-update index and presets"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
+          git add index.json presets.json fonts.json
+          git diff --staged --quiet || git commit -m "Auto-update index, presets, and fonts"
           git push
 
       - name: Purge jsDelivr cache
         run: |
-          curl -s "https://purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/index.json"
-          curl -s "https://purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/presets.json"
+          curl -s "purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/index.json"
+          curl -s "purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/presets.json"
+          curl -s "purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts.json"
