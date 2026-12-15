@@ -1,0 +1,303 @@
+[
+  {
+    "id": "EldritchVanguard-Bold",
+    "family": "EldritchVanguard Bold",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/EldritchVanguard-Bold.otf"
+  },
+  {
+    "id": "RaelaGrotesque-Black",
+    "family": "RaelaGrotesque Black",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/RaelaGrotesque-Black.ttf"
+  },
+  {
+    "id": "RaelaGrotesque-Bold",
+    "family": "RaelaGrotesque Bold",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/RaelaGrotesque-Bold.ttf"
+  },
+  {
+    "id": "RaelaGrotesque-ExtraBold",
+    "family": "RaelaGrotesque ExtraBold",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/RaelaGrotesque-ExtraBold.ttf"
+  },
+  {
+    "id": "RaelaGrotesque-ExtraLight",
+    "family": "RaelaGrotesque ExtraLight",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/RaelaGrotesque-ExtraLight.ttf"
+  },
+  {
+    "id": "RaelaGrotesque-Light",
+    "family": "RaelaGrotesque Light",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/RaelaGrotesque-Light.ttf"
+  },
+  {
+    "id": "RaelaGrotesque-Medium",
+    "family": "RaelaGrotesque Medium",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/RaelaGrotesque-Medium.ttf"
+  },
+  {
+    "id": "aakash",
+    "family": "Aakash",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/aakash.ttf"
+  },
+  {
+    "id": "aakriti-bold",
+    "family": "Aakriti Bold",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/aakriti-bold.ttf"
+  },
+  {
+    "id": "aakriti-regular",
+    "family": "Aakriti Regular",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/aakriti-regular.ttf"
+  },
+  {
+    "id": "aama",
+    "family": "Aama",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/aama.TTF"
+  },
+  {
+    "id": "abhinav",
+    "family": "Abhinav",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/abhinav.TTF"
+  },
+  {
+    "id": "arap-17",
+    "family": "Arap 17",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/arap-17.TTF"
+  },
+  {
+    "id": "arap-bi",
+    "family": "Arap Bi",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/arap-bi.ttf"
+  },
+  {
+    "id": "arap-graphic",
+    "family": "Arap Graphic",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/arap-graphic.TTF"
+  },
+  {
+    "id": "argine",
+    "family": "Argine",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/argine.otf"
+  },
+  {
+    "id": "aurellis",
+    "family": "Aurellis",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/aurellis.ttf"
+  },
+  {
+    "id": "bandito",
+    "family": "Bandito",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/bandito.ttf"
+  },
+  {
+    "id": "belfrage",
+    "family": "Belfrage",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/belfrage.otf"
+  },
+  {
+    "id": "cat-linz",
+    "family": "Cat Linz",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/cat-linz.ttf"
+  },
+  {
+    "id": "delighter",
+    "family": "Delighter",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/delighter.otf"
+  },
+  {
+    "id": "durga-regular",
+    "family": "Durga Regular",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/durga-regular.otf"
+  },
+  {
+    "id": "glow-bloom",
+    "family": "Glow Bloom",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/glow-bloom.ttf"
+  },
+  {
+    "id": "hamburg-signature",
+    "family": "Hamburg Signature",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/hamburg-signature.otf"
+  },
+  {
+    "id": "hugos-regular",
+    "family": "Hugos Regular",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/hugos-regular.ttf"
+  },
+  {
+    "id": "jonathan-signature",
+    "family": "Jonathan Signature",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/jonathan-signature.otf"
+  },
+  {
+    "id": "kanchan-nepali",
+    "family": "Kanchan Nepali",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/kanchan-nepali.TTF"
+  },
+  {
+    "id": "kantipur-nepali",
+    "family": "Kantipur Nepali",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/kantipur-nepali.TTF"
+  },
+  {
+    "id": "mystical-horror",
+    "family": "Mystical Horror",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/mystical-horror.otf"
+  },
+  {
+    "id": "nepali",
+    "family": "Nepali",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/nepali.TTF"
+  },
+  {
+    "id": "newston-regular",
+    "family": "Newston Regular",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/newston-regular.ttf"
+  },
+  {
+    "id": "pierknife-regular",
+    "family": "Pierknife Regular",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/pierknife-regular.otf"
+  },
+  {
+    "id": "preeti-bold",
+    "family": "Preeti Bold",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/preeti-bold.otf"
+  },
+  {
+    "id": "preeti-regular",
+    "family": "Preeti Regular",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/preeti-regular.TTF"
+  },
+  {
+    "id": "raela-grotesque-regular",
+    "family": "Raela Grotesque Regular",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/raela-grotesque-regular.ttf"
+  },
+  {
+    "id": "raela-grotesque-semi-bold",
+    "family": "Raela Grotesque Semi Bold",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/raela-grotesque-semi-bold.ttf"
+  },
+  {
+    "id": "raela-grotesque-thin",
+    "family": "Raela Grotesque Thin",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/raela-grotesque-thin.ttf"
+  },
+  {
+    "id": "rooster-font",
+    "family": "Rooster Font",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/rooster-font.ttf"
+  },
+  {
+    "id": "silent-autograph",
+    "family": "Silent Autograph",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/silent-autograph.otf"
+  },
+  {
+    "id": "stravyn",
+    "family": "Stravyn",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/stravyn.otf"
+  },
+  {
+    "id": "valore-italic",
+    "family": "Valore Italic",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/valore-italic.otf"
+  },
+  {
+    "id": "valore-regular",
+    "family": "Valore Regular",
+    "category": "General",
+    "format": "otf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/valore-regular.otf"
+  },
+  {
+    "id": "veneza",
+    "family": "Veneza",
+    "category": "General",
+    "format": "ttf",
+    "fontUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts/veneza.ttf"
+  }
+]
