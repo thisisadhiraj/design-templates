@@ -80,14 +80,24 @@
     "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/offer--best-sale-shop-now.json"
   },
   {
-    "id": "offer--sale-only-this-week-50%-off",
-    "title": "Sale Only This Week 50% Off",
+    "id": "offer--sale-black-friday",
+    "title": "Sale Black Friday",
     "category": "Offer",
-    "tags": "offer, sale, only, this, week, 50%, off",
+    "tags": "offer, sale, black, friday",
     "format": "json",
     "version": 1,
-    "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/offer--sale-only-this-week-50%-off.jpeg",
-    "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/offer--sale-only-this-week-50%-off.json"
+    "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/offer--sale-black-friday.svg",
+    "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/offer--sale-black-friday.json"
+  },
+  {
+    "id": "offer--sale-only-this-week",
+    "title": "Sale Only This Week",
+    "category": "Offer",
+    "tags": "offer, sale, only, this, week",
+    "format": "json",
+    "version": 1,
+    "thumbnail": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/thumbs/offer--sale-only-this-week.jpeg",
+    "dataUrl": "https://cdn.jsdelivr.net/gh/thisisadhiraj/design-templates@main/templates/offer--sale-only-this-week.json"
   },
   {
     "id": "wedding-mehendi",
