@@ -1,6 +1,7 @@
 name: Auto-Update index.json, presets.json & fonts.json
 
 on:
+ workflow_dispatch:
   push:
     branches: [ main ]
     paths:
@@ -140,6 +141,6 @@ jobs:
 
       - name: Purge jsDelivr cache
         run: |
-          curl -s "purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/index.json"
-          curl -s "purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/presets.json"
-          curl -s "purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts.json"
+          curl -s "https://purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/index.json"
+          curl -s "https://purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/presets.json"
+          curl -s "https://purge.jsdelivr.net/gh/thisisadhiraj/design-templates@main/fonts.json"
